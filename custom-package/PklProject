@@ -1,0 +1,12 @@
+amends "pkl:Project"
+
+package {
+  name = "custom-config"
+  baseUri = "package://localhost:8443/custom-config"
+  version = "1.0.0"
+  packageZipUrl = "https://localhost:8443/custom-config@\(version).zip"
+  authors {
+    "User <user@mail.com>"
+  }
+  description = "Custom hooks configuration for hk"
+}

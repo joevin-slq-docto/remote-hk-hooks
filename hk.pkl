@@ -1,0 +1,10 @@
+amends "package://localhost:8443/custom-config@1.0.0#/Config.pkl"
+import "package://github.com/jdx/hk/releases/download/v1.20.0/hk@1.20.0#/Builtins.pkl"
+
+hooks {
+    ["pre-commit"] {
+        steps {
+            ["prettier"] = Builtins.prettier
+        }
+    }
+}
